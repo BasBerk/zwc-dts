@@ -7,7 +7,7 @@ sidebar: True
 description: "Instapkoers voor beginnende wielrenners bij DTS Zaanstreek"
 ---
 
-# Kom jij ook koersen?
+## Kom jij ook koersen?
 
 ![Instapkoers 2026](/images/news/instapkoers2026.png)
 

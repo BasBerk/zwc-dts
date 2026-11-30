@@ -5,8 +5,6 @@ include_footer: True
 sidebarlogo: logo
 ---
 
-# Elite/Belofte: De Top van het Amateurwielrennen
-
 Vanuit onze wielervereniging werken we samen met andere verenigingen om de elite/belofte
 renners te ondersteunen in hun ambitie om de top van het amateurwielrennen te bereiken.
 Dit doen we doormiddel van deel te nemen aan de samenwerking die WPGA heet.

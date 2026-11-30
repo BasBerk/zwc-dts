@@ -5,7 +5,6 @@ sidebarlogo: logo
 include_footer: True
 ---
 
-# Kermis Wielerronde van Assendelft
 Als startschot van de kermisweek organiseert het ‘Comité van de Ronde van Assendelft’ in
 samenwerking met ‘Zaanlandse Wielerclub DTS’ al sinds 1973 jaarlijks de Kermis Wielerronde van
 Assendelft. Het is dit jaar op zaterdag 4 oktober alweer tijd voor de 53e editie.

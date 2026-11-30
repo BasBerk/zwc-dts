@@ -5,8 +5,6 @@ sidebarlogo: logo
 include_footer: True
 ---
 
-# Sportklasse: Passie voor Wielrennen op Competitieniveau
-
 Welkom bij de afdeling van de sportklasse binnen onze wielervereniging. Of je 
 nu een enthousiaste amateur bent, terugkeert in de sport na een pauze, of 
 gewoon houdt van de sportieve uitdaging, de sportklasse is de ideale plaats om

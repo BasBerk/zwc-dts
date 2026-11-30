@@ -5,8 +5,6 @@ include_footer: True
 sidebarlogo: logo
 ---
 
-# Welkom bij de Nieuwelingen – De Toekomst van Wielrennen in Nederland
-
 Bij onze wielervereniging moedigen wij de passie voor wielrennen aan bij alle
 leeftijden en niveaus. Een van de categorieen zijn de 'nieuwelingen'. Maar wat 
 houdt deze categorie 

@@ -5,8 +5,6 @@ sidebarlogo: logo
 include_footer: True
 ---
 
-# KNWU-licenties en categorieën
-
 **De juiste categorie voor jouw leeftijd**
 
 Bij DTS rijden we volgens de officiële KNWU-categorieën. Deze zijn ingedeeld op basis van het kalenderjaar waarin je de betreffende leeftijd bereikt. Zo weet je altijd precies in welke categorie je hoort.

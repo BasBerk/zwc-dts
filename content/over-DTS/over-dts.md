@@ -5,7 +5,7 @@ sidebarlogo: logo
 include_footer: True
 ---
 
-# Dagelijk bestuur
+## Dagelijk bestuur
 
 | Functie           | Naam                  | Mailadres                 |
 | ----------------- | --------------------- | ------------------------- |
