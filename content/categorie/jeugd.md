@@ -5,83 +5,67 @@ include_footer: True
 sidebarlogo: logo
 ---
 
-# Ontdek de Jeugdcategorieën in Wielrennen: De Basis voor Toekomstige Kampioenen!
+# Wielrennen begint bij ZWC DTS – vanaf 8 jaar!
 
-Bij ZWC-DTS geloven we sterk in een solide basis voor onze 
-jonge wielrenners. Het wielrennen in Nederland kent een gestructureerde 
-opbouw wat betreft jeugdcategorieën, die ons in staat stelt om kinderen van 
-alle leeftijden de basisbeginselen van de wielersport te leren en hen te 
-begeleiden in hun sportieve ontwikkeling. Bij ZWC-DTS bieden we naast trainingen
-ook andere leuke activiteiten aan voor onze jeugdleden, onder andere wordt er
-ieder jaar een trainingskamp georganiseerd.
+Ben je 8 jaar of ouder en wil je leren wielrennen? Dan is ZWC DTS dé plek voor jou! Bij ons rijdt een enthousiaste groep jeugdleden tussen de 8 en 14 jaar die samen trainen, lachen en wedstrijden rijden.
 
+Wielrennen lijkt misschien een individuele sport, maar bij ons doe je het samen. Samen trainen, samen winnen, samen lachen, dáár wordt je sterker van. Daarom organiseren we regelmatig leuke activiteiten die het teamgevoel versterken. Want wie zich thuis voelt bij de club, presteert beter én heeft dubbel zoveel plezier.
 
-Hieronder vindt u een overzicht 
-van de verschillende jeugdcategorieën die onze vereniging ondersteunt.
+**Kom een keer meedoen en ontdek het zelf!**
 
-### Categorie 1 (8 jaar)
+## Trainingen
 
-Vanaf 8 jaar kun je starten met wielrennen en begint je eerste officiële competitiejaar. De focus ligt op spelenderwijs leren en de fietsbasis.​​​​​​​​​​​​​​​​
+**Professionele training, met plezier als uitgangspunt**
 
-### Categorie 2 (9 jaar)
-Met een jaar ervaring op zak, beginnen de renners aan categorie 2. We bouwen l
-angzaam de technische vaardigheden uit en introduceren tactische elementen.
+Bij ZWC DTS train je onder begeleiding van KNWU-opgeleide trainers. Zij zorgen dat elke training weer anders is: behendigheid, snelheid, rijden in een peloton, waaiers én echte wedstrijdelementen komen allemaal aan bod. Zo word je een allround wielrenner die zich overal staande weet te houden.
 
-### Categorie 3 (10 jaar)
-Hier beginnen we met het verder ontwikkelen van fietsvaardigheden en het leren 
-van racestrategieën. De races worden al iets langer en uitdagender.
+Wij geloven dat plezier het allerbelangrijkste is. Kinderen die met een glimlach trainen, boeken de meeste vooruitgang.
 
-### Categorie 4 (11 jaar)
-Op 11-jarige leeftijd verwachten we een grotere zelfstandigheid op de fiets 
-en voorzien we in meer gestructureerde trainingen die gericht zijn op competitie.
+De jeugdtraining duurt een uur. Word je sterker en kan je meer aan? Dan mag je, in overleg met de trainer, meetrainen met de nieuwelingen en volwassenen. Zo groeit iedereen in zijn of haar eigen tempo.
 
-### Categorie 5 (12 jaar)
-Naarmate de renners ouder worden, verhogen we het trainingsniveau en worden 
-de wedstrijden steeds serieuzer en strategischer. We bevorderen ook de teamgeest 
-en leren de kinderen over het belang van teamwork.
+## Trainingsdagen en -locatie
 
-### Categorie 6 (13 jaar)
-De fysieke en strategische trainingen worden intensiever. We bereiden onze 
-renners voor op het omgaan met langere en meer veeleisende parcoursen.
+Alle trainingen vinden plaats op het eigen parcours van ZWC DTS: 's zomers op het geasfalteerde trainingsparcours, 's winters op het crossparcours. Veilig, vertrouwd en vlak bij huis.
 
-### Categorie 7 (14 jaar)
-Als laatste stap voor het bereiken van de nieuwelingen categorie leggen we een
-solide basis voor de overstap. De races zijn bijna van gelijke lengte en 
-intensiviteit als bij de nieuwelingen.
+**Zomerseizoen (op de weg) - 2x per week**
 
-## Training en Wedstrijden
-Elke categorie krijgt trainingen die zijn aangepast aan hun leeftijd en 
-ontwikkelingsniveau. De trainingen bij DTS worden verzorgd door gediplomeerde trainers. 
-De wedstrijden die bij deze categorieën horen zijn vaak 
-korter dan die voor oudere renners, maar bieden voldoende uitdaging en opwinding
-voor onze jonge atleten.
+- Dinsdag- en donderdagavond, 18.00 – 19.00 uur
+- Van de start van de zomertijd tot en met de laatste week van september
 
-We richten ons op een allround ontwikkeling, waarbij plezier in de sport 
-centraal staat. We geloven dat een kind dat plezier heeft in het fietsen, 
-gemotiveerd blijft om te trainen en te racen.
+**Winterseizoen (op de cross) - 1x per week**
 
-Tijdens de training leer je allerlei dingen, zoals stuurbeheersing,
-hoe een bocht goed te fietsen met hogere snelheid bijvoorbeeld, maar er 
-zijn ook trainingen met veel sprints of waarbij je juist een heel lang stuk
-op hetzelfde tempo gaat rijden, een duurtraining. Ook wordt er op het parcours
-tijdrijden geoefend.
+- Dinsdagavond, 18.00 – 19.00 uur
+- Van eind september tot en met eind december
 
-Er wordt vanaf de zomertijd 2 keer per week getraind en daarnaast wordt er 
-verwacht dat je wedstrijden gaat rijden. Tijdens de winter doen we aan 
-veldrijden/ mountainbiken op ons eigen cross-parcours.
-Er wordt getraind op het DTS parcours, dit is een afgesloten parcours. En 
-er wordt “buiten” gereden, je gaat dan op de gewone openbare weg met je
-groep fietsen, natuurlijk wel met genoeg begeleiding van “meerij ouders” en
-trainers. Je kunt dan bijvoorbeeld naar het Twiske fietsen of soms richting
-Purmerend.
+## Weerprotocol
 
+Bij ZWC DTS gaat veiligheid altijd vóór plezier. Voor alle trainingen, wedstrijden en activiteiten volgen we de KNMI-weercodes en de richtlijnen van het officiële **KNWU-protocol bij extreem weer**. De veiligheid en gezondheid van onze (jeugd)renners staan daarbij altijd centraal.
 
+**Code Groen –Volledig programma**  
+Geen weer risico's: trainingen en wedstrijden gaan gewoon door volgens het normale schema.
 
-# Doe Mee!
-Geïnteresseerd om deel uit te maken van onze jeugd?
-Of je nu wilt beginnen met wielrennen of je wielerambities naar een hoger niveau
-wilt tillen, ZWC-DTS biedt een uitnodigende en ondersteunende 
-omgeving voor iedere jonge renner. Neem contact met ons op via [contact]({{< ref "../contact.md" >}}) 
-voor meer informatie over onze jeugdprogramma's!
+**Code Geel – Alles gaat door, met extra oplettendheid**  
+Activiteiten gaan in principe door, maar de trainers letten extra goed op de situatie op het parcours:
 
-{{< cta >}}
+- het programma kan worden aangepast: inkorten, extra drinkpauzes of de intensiteit omlaag;
+- bij plotseling opkomend noodweer, hagel, zware windstoten of dreigend onweer kan een training ter plaatse alsnog direct worden stopgezet of afgelast. Bij onweer schuilen we in het clubhuis.
+
+**Code Oranje & Rood – Alles afgelast**  
+Bij code Oranje of Rood zijn alle trainingen, wedstrijden en activiteiten definitief afgelast en mag het parcours niet worden bereden.
+
+We zullen in geval van code oranje en rood dit ook delen middels ons whatsapp kanaal.
+
+<div class="buttons is-centered mt-5">
+  <a href="/proefles-jeugd" class="button is-primary is-medium">
+    <span>Proefles</span>
+  </a>
+  <a href="/jeugd-aan-de-slag" class="button is-info is-medium">
+    <span>Wat heb je nodig?</span>
+  </a>
+  <a href="/knwu-licenties" class="button is-info is-medium">
+    <span>KNWU licenties</span>
+  </a>
+  <a href="/jeugdverzet" class="button is-info is-medium">
+    <span>Jeugdverzet</span>
+  </a>
+</div>
