@@ -43,13 +43,18 @@ params:
     # Main hero title
     title: Zaanse wielerclub DTS.
     # Hero subtitle (optional)
-    subtitle: Door Training Sterk anno 1921. ZWC-DTS is een club met
-      een rijke historie en open voor alle niveaus van het wielrennen. Wil jij beter 
-      worden, of gewoon lekker fietsen, bij DTS ben je welkom.
+    subtitle: "Anno 1921. ZWC-DTS is een wielrenclub met een rijke historie en voor alle niveaus.
+      Wie je ook bent: of je nu beter wilt worden, of gewoon lekker wilt fietsen – bij DTS ben je welkom."
+    # Second subtitle paragraph (optional)
+    subtitle2: "Heb je een kind tussen de 8 en 14 jaar dat wil leren wielrennen? Ook voor hen hebben we
+      een enthousiaste jeugdgroep, met ervaren trainers en veel plezier tijdens het fietsen."
     # Button text
     buttontext: Proefles of Lid worden
     # Where the main hero button links to
     buttonlink: "/contact"
+    # Second hero button (optional)
+    button2text: Jeugd
+    button2link: "/categorie/jeugd"
     # Hero image (from static/images/___)
     image: dts-race.jpg
     # Footer logos (from static/images/logos/clients/*.svg)

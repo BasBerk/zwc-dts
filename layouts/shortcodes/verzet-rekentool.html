@@ -1,0 +1,215 @@
+<div class="box" id="vr-rekentool">
+    <h3 class="title is-4">Rekentool jeugdverzet</h3>
+
+    <div class="columns is-multiline">
+        <div class="column is-half">
+            <div class="field">
+                <label class="label">Jongen / Meisje</label>
+                <div class="control">
+                    <label class="radio">
+                        <input type="radio" name="vr-geslacht" value="jongen" checked> Jongen
+                    </label>
+                    <label class="radio">
+                        <input type="radio" name="vr-geslacht" value="meisje"> Meisje
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <div class="column is-half">
+            <div class="field">
+                <label class="label" for="vr-categorie">Categorie</label>
+                <div class="control">
+                    <div class="select">
+                        <select id="vr-categorie">
+                            <option value="U6">U6</option>
+                            <option value="U7">U7</option>
+                            <option value="U8">U8</option>
+                            <option value="U9">U9</option>
+                            <option value="U10">U10</option>
+                            <option value="U11" selected>U11</option>
+                            <option value="U12">U12</option>
+                            <option value="U13">U13</option>
+                            <option value="U14">U14</option>
+                            <option value="U15">U15</option>
+                            <option value="U17">U17 (Nieuwelingen)</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="column is-half">
+            <div class="field">
+                <label class="label" for="vr-wiel">Wielmaat</label>
+                <div class="control">
+                    <div class="select">
+                        <select id="vr-wiel">
+                            <option value="700c" selected>700c / 28 inch</option>
+                            <option value="26">26 inch</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="column is-half">
+            <div class="field">
+                <label class="label" for="vr-band">Bandbreedte</label>
+                <div class="control">
+                    <div class="select">
+                        <select id="vr-band">
+                            <option value="21">21 mm</option>
+                            <option value="23">23 mm</option>
+                            <option value="25" selected>25 mm</option>
+                            <option value="28">28 mm</option>
+                            <option value="30">30 mm</option>
+                            <option value="32">32 mm</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="column is-half">
+            <div class="field">
+                <label class="label" for="vr-omtrek">Bandomtrek (mm)</label>
+                <div class="control">
+                    <input class="input" id="vr-omtrek" type="number" min="1000" max="2500" step="1" value="2109">
+                </div>
+                <p class="help">Ingevuld op basis van wielmaat en bandbreedte. Zelf gemeten? Pas de waarde aan.</p>
+            </div>
+        </div>
+
+        <div class="column is-half">
+            <div class="field">
+                <label class="label" for="vr-voor">Voorblad: <span id="vr-voor-waarde"></span> tanden</label>
+                <div class="control">
+                    <input id="vr-voor" type="range" min="30" max="53" step="1" value="44" style="width: 100%;">
+                </div>
+            </div>
+        </div>
+
+        <div class="column is-half">
+            <div class="field">
+                <label class="label" for="vr-achter">Kleinste tandwiel achter: <span id="vr-achter-waarde"></span> tanden</label>
+                <div class="control">
+                    <input id="vr-achter" type="range" min="10" max="28" step="1" value="16" style="width: 100%;">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="notification" id="vr-resultaat">
+        <p class="is-size-5">Development: <strong id="vr-development"></strong> per trapomwenteling</p>
+        <p>Maximaal toegestaan voor <span id="vr-cat-label"></span>: <strong id="vr-max"></strong></p>
+        <p class="is-size-5 mt-2"><strong id="vr-status"></strong></p>
+    </div>
+
+    <h4 class="title is-5">Keuzehulp</h4>
+    <p id="vr-advies"></p>
+
+    <details class="mt-3">
+        <summary>Toon kleinste toegestane tandwiel achter per voorblad</summary>
+        <div class="table-container mt-2">
+            <table class="table is-narrow is-striped is-fullwidth">
+                <thead>
+                    <tr>
+                        <th>Voorblad</th>
+                        <th>Kleinste tandwiel achter</th>
+                        <th>Development</th>
+                    </tr>
+                </thead>
+                <tbody id="vr-tabel"></tbody>
+            </table>
+        </div>
+    </details>
+
+    <p class="is-size-7 mt-4">
+        Deze uitkomst is een indicatie. De bandomtrek verschilt per merk en bandenspanning;
+        bij de verzetscontrole is de uitrolmeting leidend.
+    </p>
+</div>
+
+<script>
+(function () {
+    // Bandomtrek in mm per wielmaat en bandbreedte
+    var omtrek = {
+        "700c": { 21: 2090, 23: 2096, 25: 2109, 28: 2127, 30: 2140, 32: 2152 },
+        "26":   { 21: 1888, 23: 1901, 25: 1913, 28: 1932, 30: 1944, 32: 1953 }
+    };
+
+    // KNWU maximaal verzet wegwielrennen in meters
+    var maxVerzet = {
+        jongen: { U6: 5.50, U7: 5.50, U8: 5.50, U9: 5.50, U10: 5.50, U11: 5.90, U12: 5.90, U13: 6.30, U14: 6.30, U15: 6.70, U17: 7.68 },
+        meisje: { U6: 5.50, U7: 5.50, U8: 5.50, U9: 5.50, U10: 5.50, U11: 5.50, U12: 5.90, U13: 5.90, U14: 6.30, U15: 6.30, U17: 7.68 }
+    };
+
+    var ACHTER_MIN = 10, ACHTER_MAX = 28, VOOR_MIN = 30, VOOR_MAX = 53;
+
+    function el(id) { return document.getElementById(id); }
+
+    function meters(m) { return m.toFixed(2).replace(".", ",") + " m"; }
+
+    function development(voor, achter, omtrekMm) {
+        return voor / achter * omtrekMm / 1000;
+    }
+
+    // Vergelijken op hele centimeters, zoals de uitkomst wordt getoond
+    function toegestaan(dev, max) {
+        return Math.round(dev * 100) <= Math.round(max * 100);
+    }
+
+    function kleinsteAchter(voor, omtrekMm, max) {
+        for (var achter = ACHTER_MIN; achter <= ACHTER_MAX; achter++) {
+            if (toegestaan(development(voor, achter, omtrekMm), max)) return achter;
+        }
+        return null;
+    }
+
+    function bereken(e) {
+        var geslacht = document.querySelector('input[name="vr-geslacht"]:checked').value;
+        var categorie = el("vr-categorie").value;
+        var standaard = omtrek[el("vr-wiel").value][el("vr-band").value];
+        // Nieuwe wielmaat of band: eigen omtrek vervangen door de standaardwaarde
+        if (e && (e.target.id === "vr-wiel" || e.target.id === "vr-band")) el("vr-omtrek").value = standaard;
+        var omtrekMm = parseFloat(el("vr-omtrek").value);
+        if (!(omtrekMm > 0)) omtrekMm = standaard;
+        var voor = parseInt(el("vr-voor").value, 10);
+        var achter = parseInt(el("vr-achter").value, 10);
+        var max = maxVerzet[geslacht][categorie];
+        var dev = development(voor, achter, omtrekMm);
+        var ok = toegestaan(dev, max);
+
+        el("vr-voor-waarde").textContent = voor;
+        el("vr-achter-waarde").textContent = achter;
+        el("vr-development").textContent = meters(dev);
+        el("vr-cat-label").textContent = categorie + " " + (geslacht === "jongen" ? "jongens" : "meisjes");
+        el("vr-max").textContent = meters(max);
+        el("vr-status").textContent = ok ? "Toegestaan" : "Te zwaar";
+        el("vr-resultaat").className = "notification " + (ok ? "is-success" : "is-danger");
+
+        var advies = kleinsteAchter(voor, omtrekMm, max);
+        el("vr-advies").textContent = advies === null
+            ? "Met een voorblad van " + voor + " tanden is zelfs een tandwiel van " + ACHTER_MAX + " achter te zwaar. Kies een kleiner voorblad."
+            : "Met een voorblad van " + voor + " tanden mag je kleinste tandwiel achter minimaal " + advies +
+              " tanden hebben (" + meters(development(voor, advies, omtrekMm)) + ").";
+
+        var rijen = "";
+        for (var v = VOOR_MIN; v <= VOOR_MAX; v++) {
+            var a = kleinsteAchter(v, omtrekMm, max);
+            var stijl = v === voor ? ' class="is-selected"' : "";
+            rijen += "<tr" + stijl + "><td>" + v + "</td><td>" + (a === null ? "&ndash;" : a) +
+                "</td><td>" + (a === null ? "&ndash;" : meters(development(v, a, omtrekMm))) + "</td></tr>";
+        }
+        el("vr-tabel").innerHTML = rijen;
+    }
+
+    var invoer = document.querySelectorAll("#vr-rekentool input, #vr-rekentool select");
+    for (var i = 0; i < invoer.length; i++) {
+        invoer[i].addEventListener("input", bereken);
+        invoer[i].addEventListener("change", bereken);
+    }
+    bereken();
+})();
+</script>
