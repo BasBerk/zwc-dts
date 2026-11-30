@@ -1,11 +1,10 @@
 ---
-title: Oostzaan
+title: "Ronde van Oostzaan (GEANNULEERD voor 2026)"
 include_footer: True
 sidebar: true
 sidebarlogo: logo
 ---
 
-# Ronde van Oostzaan (GEANNULEERD voor 2026)
 Naast de Kermis Wielerronde van Assendelft is ook de Ronde van Oostzaan een echte kermiskoers. Deze ronde staat al sinds 1971 op de eerste zondag van augustus op de wielerkalender en in dit weekend wordt doorgaans ook de kermis van Oostzaan georganiseerd.
 
 DTS draagt, in samenwerking met een sterk en actief plaatselijk comité, zorg voor de organisatie.

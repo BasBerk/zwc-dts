@@ -5,7 +5,6 @@ sidebar: true
 sidebarlogo: logo
 ---
 
-# Ronde van Krommenie
 Pinkster Ronde van Krommenie
 
 De Pinkster Ronde van Krommenie is voor het laatst verreden op 9 juni 2019.Door corona is de Ronde van Krommenie in 2020 en 2021 niet verreden en vanaf 2022 is de organisatie niet meer van de grond gekomen

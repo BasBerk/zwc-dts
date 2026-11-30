@@ -7,7 +7,7 @@ include_footer: True
 image: "/images/news/instapkoers2025.jpg"
 ---
 
-# Kom jij ook koersen?
+## Kom jij ook koersen?
 
 Met trots presenteren we de DTS Instapkoers 2025, het perfecte instapprogramma voor beginnende wielrenners die willen leren koersen! Vanaf 18 april 2025 organiseren we elke vrijdagavond om 19:00 uur laagdrempelige koerssessies op ons parcours bij Sportpark Kalverhoek.
 

@@ -5,7 +5,7 @@ include_footer: treu
 sidebarlogo: logo
 ---
 
-# Jeugd
+## Jeugd
 
 | Categorie | Beschrijving |
 |-----------|--------------|
@@ -19,12 +19,12 @@ sidebarlogo: logo
 
 Meer informatie over ons jeugd programma kunt u hier vinden: [Jeugd](/categorie/jeugd)
 
-# Nieuwelingen
+## Nieuwelingen
 Nieuwelingen (M/V) (15 t/m 16 jaar)
 Meer informatie over ons programma voor de nieuwelingen:
 [Nieuwelingen](/categorie/nieuwelingen)
 
-# Sportklasse
+## Sportklasse
 
 Voor iedereen boven de 18+ hebben wij als DTS het volgende te bieden: [Sportklasse](/categorie/sportklasse)
 

@@ -5,7 +5,7 @@ sidebarlogo: logo
 include_footer: True
 ---
 
-# Eerste keer op de racefiets? Kom het gratis uitproberen!
+## Eerste keer op de racefiets? Kom het gratis uitproberen!
 
 Nog geen eigen racefiets of helm? Geen probleem! Bij ZWC DTS krijg je **vier gratis proeflessen**, inclusief materiaal. Wij zorgen namelijk voor een passende fiets en helm, zodat jij lekker kunt meefietsen.
 

@@ -5,7 +5,6 @@ sidebarlogo: logo
 include_footer: True
 ---
 
-# Trainings- en Wedstrijdoverzicht
 Welkom bij ZWC-DTS Trainings- en Wedstrijdoverzicht!
 Blijf op de hoogte van alle trainingssessies en aankomende wedstrijden. 
 Deze pagina is jouw centrale plek voor de meest actuele informatie rondom 

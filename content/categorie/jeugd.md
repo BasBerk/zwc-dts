@@ -5,8 +5,6 @@ include_footer: True
 sidebarlogo: logo
 ---
 
-# Wielrennen begint bij ZWC DTS – vanaf 8 jaar!
-
 Ben je 8 jaar of ouder en wil je leren wielrennen? Dan is ZWC DTS dé plek voor jou! Bij ons rijdt een enthousiaste groep jeugdleden tussen de 8 en 14 jaar die samen trainen, lachen en wedstrijden rijden.
 
 Wielrennen lijkt misschien een individuele sport, maar bij ons doe je het samen. Samen trainen, samen winnen, samen lachen, dáár wordt je sterker van. Daarom organiseren we regelmatig leuke activiteiten die het teamgevoel versterken. Want wie zich thuis voelt bij de club, presteert beter én heeft dubbel zoveel plezier.

@@ -5,8 +5,6 @@ include_footer: True
 sidebarlogo: logo
 ---
 
-# Junioren Wielrennen: Een Nieuwe Fase vol Uitdagingen en Kansen
-
 Binnen onze wielervereniging is er aandacht voor de junioren, 
 een dynamische leeftijdscategorie die jonge talentvolle renners de kans geeft 
 om hun passie voor wielrennen naar een hoger niveau te tillen. Als je tussen 

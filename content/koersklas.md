@@ -5,8 +5,6 @@ sidebarlogo: logo
 include_footer: True
 ---
 
-# ZWC-DTS | KOERS•KLAS
-
 KOERS•KLAS is een wielercollectief binnen ZWC-DTS, voor renners die samen willen
 trainen, koersen en groeien.
 

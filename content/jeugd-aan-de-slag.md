@@ -5,8 +5,6 @@ sidebarlogo: logo
 include_footer: True
 ---
 
-# Aan de slag bij ZWC DTS – dit heb je nodig
-
 Na je vier gratis proeflessen weet je het zeker: je wilt verder! Top, want dan zorg je dat je goed voorbereid de weg op gaat. Hieronder lees je precies wat je nodig hebt.
 
 ## Lidmaatschap

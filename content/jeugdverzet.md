@@ -5,8 +5,6 @@ sidebarlogo: logo
 include_footer: True
 ---
 
-# Jeugdverzet – bescherm je knieën, rijd eerlijk
-
 ## Waarom een maximaal jeugdverzet?
 
 In het jeugdwielrennen geldt een maximaal toegestaan verzet: de afstand die je aflegt met één volledige trapomwenteling. Deze regel beschermt jonge renners tegen overbelasting van de knieën én zorgt dat elk kind in dezelfde categorie met één omwenteling evenveel meters fietst. Zo blijft de competitie eerlijk en blijven jij en je knieën gezond.
