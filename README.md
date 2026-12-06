@@ -1,301 +1,318 @@
-[bep]: https://github.com/bep
-[bugs]: https://github.com/gohugoio/hugo/issues?q=is%3Aopen+is%3Aissue+label%3ABug
-[contributing]: CONTRIBUTING.md
-[create a proposal]: https://github.com/gohugoio/hugo/issues/new?labels=Proposal%2C+NeedsTriage&template=feature_request.md
-[documentation repository]: https://github.com/gohugoio/hugoDocs
-[documentation]: https://gohugo.io/documentation
-[dragonfly bsd, freebsd, netbsd, and openbsd]: https://gohugo.io/installation/bsd
-[features]: https://gohugo.io/about/features/
-[forum]: https://discourse.gohugo.io
-[friends]: https://github.com/gohugoio/hugo/graphs/contributors
-[go]: https://go.dev/
-[hugo modules]: https://gohugo.io/hugo-modules/
-[installation]: https://gohugo.io/installation
-[issue queue]: https://github.com/gohugoio/hugo/issues
-[linux]: https://gohugo.io/installation/linux
-[macos]: https://gohugo.io/installation/macos
-[prebuilt binary]: https://github.com/gohugoio/hugo/releases/latest
-[requesting help]: https://discourse.gohugo.io/t/requesting-help/9132
-[spf13]: https://github.com/spf13
-[static site generator]: https://en.wikipedia.org/wiki/Static_site_generator
-[support]: https://discourse.gohugo.io
-[themes]: https://themes.gohugo.io/
-[website]: https://gohugo.io
-[windows]: https://gohugo.io/installation/windows
+# Zo werkt de website van ZWC DTS
 
-<a href="https://gohugo.io/"><img src="https://raw.githubusercontent.com/gohugoio/gohugoioTheme/master/static/images/hugo-logo-wide.svg?sanitize=true" alt="Hugo" width="565"></a>
+## In het kort
 
-A fast and flexible static site generator built with love by [bep], [spf13], and [friends] in [Go].
+De website zwc-dts.nl bestaat uit gewone tekstbestanden die op GitHub staan. Wie een tekst aanpast en die wijziging goedkeurt, ziet hem een paar minuten later vanzelf op de site. Er is geen inlogscherm of beheerpagina zoals bij WordPress: GitHub is het beheerpaneel.
 
+De keten werkt zo:
+
+1. Je past een tekst aan of voegt een foto toe, meestal gewoon in je browser op github.com.
+2. GitHub bewaart die wijziging, met je naam en een korte omschrijving erbij.
+3. Iemand keurt de wijziging goed (dat kan jijzelf zijn).
+4. Een programma genaamd Hugo maakt van alle teksten een complete website.
+5. GitHub zet die website online op zwc-dts.nl. Dit duurt ongeveer 1 minuut.
+
+```mermaid
+flowchart LR
+    A["<b>Jij</b><br/>past tekst of foto aan<br/>op github.com"] --> B["<b>Branch</b><br/>veilige kopie,<br/>nog niet online"]
+    B --> C["<b>Pull request</b><br/>meekijken,<br/>dan mergen"]
+    C --> D["<b>Hugo</b><br/>bouwt de site<br/>automatisch, ±1 min"]
+    D --> E["<b>zwc-dts.nl</b><br/>wijziging staat online"]
+    style C stroke-width:3px
+```
+
+Je hoeft dus niets te installeren om teksten te wijzigen. Alleen een GitHub-account en toegang tot de repository (de map met alle bestanden van de site).
+
+## Begrippen in gewone taal
+
+Je komt een handvol Engelse woorden tegen. Dit is wat ze betekenen.
+
+| Woord | Wat het is | Vergelijking |
+| --- | --- | --- |
+| Git | Een programma dat elke wijziging aan bestanden bijhoudt: wie, wat en wanneer. Elke oude versie blijft terug te halen. | "Versiegeschiedenis" in Word of Google Docs, maar dan voor een hele map. |
+| GitHub | De website (github.com) waar onze bestanden met Git worden bewaard. Hier pas je teksten aan en keur je wijzigingen goed. | Een gedeelde Google Drive-map met ingebouwde versiegeschiedenis. |
+| Repository (repo) | De map op GitHub met alle bestanden van de website. Die van ons heet BasBerk/zwc-dts. | De projectmap. |
+| Commit | Eén opgeslagen wijziging, met een korte omschrijving zoals "Uitslag Ronde van Assendelft toegevoegd". | Op "Opslaan" drukken, met een notitie erbij. |
+| Branch | Een eigen kopie van de site waarin je veilig kunt werken zonder de echte site te raken. De echte site heet `master`. | Een conceptversie naast het origineel. |
+| Pull request (PR) | Een verzoek om je wijzigingen uit een branch over te nemen in de echte site. Anderen kunnen meekijken en reageren. | "Wil je dit even nakijken voor het online gaat?" |
+| Merge | Het goedkeuren en samenvoegen van een pull request. Daarna gaat de wijziging live. | Het concept definitief maken. |
+| Hugo | Het programma dat van de losse tekstbestanden een complete website bouwt, met menu, opmaak en sponsors. | Een drukkerij: jij levert de tekst, Hugo maakt het boekje. |
+| Markdown | De eenvoudige schrijfwijze van onze tekstbestanden. Met een paar tekens maak je kopjes, vet en lijstjes. | Opmaak met leestekens in plaats van knoppen. |
+| GitHub Actions | Het automatische stappenplan dat na elke merge Hugo laat bouwen en de site online zet. | De bezorger die het boekje rondbrengt. |
+
+## Stap 1: een GitHub-account aanmaken
+
+Een account is gratis en duurt ongeveer 5 minuten.
+
+1. Ga naar [github.com/signup](https://github.com/signup).
+2. Vul je e-mailadres in. Gebruik een adres dat je echt leest, want GitHub stuurt er een code naartoe.
+3. Kies een wachtwoord. Kies bij voorkeur een lang wachtwoord en bewaar het in een wachtwoordmanager.
+4. Kies een gebruikersnaam, bijvoorbeeld `voornaam-achternaam`. Deze is zichtbaar voor anderen.
+5. Los de korte puzzel op die controleert of je een mens bent.
+6. Vul de code in die je per e-mail ontvangt.
+7. Kies het gratis plan ("Free"). Vragen over je werk of team mag je overslaan.
+
+### Tweestapsverificatie
+
+GitHub vraagt je binnen enkele weken om tweestapsverificatie aan te zetten. Dat betekent dat je bij het inloggen naast je wachtwoord ook een code invult van een app op je telefoon. Gebruik daarvoor bijvoorbeeld Google Authenticator of Microsoft Authenticator. Bewaar de herstelcodes die GitHub je geeft op een veilige plek.
+
+### Toegang tot de website krijgen
+
+Met een nieuw account kun je de bestanden van de site wel bekijken, maar nog niet wijzigen.
+
+1. Stuur je GitHub-gebruikersnaam naar de beheerder van de website.
+2. De beheerder nodigt je uit voor de repository BasBerk/zwc-dts.
+3. Je krijgt een e-mail van GitHub. Klik op "View invitation" en daarna op "Accept invitation".
+
+Daarna kun je meteen aan de slag. De repository vind je op [github.com/BasBerk/zwc-dts](https://github.com/BasBerk/zwc-dts). Zet hem bij je bladwijzers.
+
+## Waar staat wat
+
+Voor bijna al het werk heb je maar drie plekken nodig: `content` voor teksten, `static/images` voor foto's en `hugo.yaml` voor het menu.
+
+| Map of bestand | Wat staat erin | Voorbeeld |
+| --- | --- | --- |
+| `content/nieuws/` | Nieuwsberichten, één bestand per bericht | `content/nieuws/instapkoers.md` |
+| `content/categorie/` | Pagina's per categorie renners | `content/categorie/jeugd.md` |
+| `content/wedstrijden/` | Pagina's van onze wedstrijden | `content/wedstrijden/vuurlinie.md` |
+| `content/` (losse bestanden) | Overige pagina's | `content/lid-worden.md`, `content/wpga.md` |
+| `static/images/news/` | Foto's bij nieuwsberichten, een map per onderwerp | `static/images/news/koersklas/` |
+| `static/images/logos/` | Logo's van sponsors en adverteerders | `static/images/logos/clients/` |
+| `hugo.yaml` | Menu bovenaan, links onderaan, sponsorlogo's | De regel `- title: KOERS•KLAS` |
+| `content/_to_delete/` | Oude pagina's die niet meer gebruikt worden | Niet aanpassen |
+
+De bestandsnaam bepaalt het webadres. Het bestand `content/wpga.md` wordt de pagina zwc-dts.nl/wpga. Gebruik daarom kleine letters en streepjes in plaats van spaties.
+
+Mappen als `layouts` en `themes` bepalen de vormgeving. Die hoef je voor gewone teksten nooit aan te raken.
+
+## Markdown schrijven
+
+Elke pagina is een tekstbestand dat eindigt op `.md`. Het bestaat uit twee delen: bovenaan de instellingen tussen twee regels `---`, daaronder de tekst.
+
+### De instellingen bovenaan (frontmatter)
+
+Dit stukje vertelt Hugo hoe de pagina heet en hoe hij eruit moet zien. Voor een gewone pagina:
+
+```markdown
 ---
-
-[![GoDoc](https://godoc.org/github.com/gohugoio/hugo?status.svg)](https://godoc.org/github.com/gohugoio/hugo)
-[![Tests on Linux, MacOS and Windows](https://github.com/gohugoio/hugo/workflows/Test/badge.svg)](https://github.com/gohugoio/hugo/actions?query=workflow%3ATest)
-[![Go Report Card](https://goreportcard.com/badge/github.com/gohugoio/hugo)](https://goreportcard.com/report/github.com/gohugoio/hugo)
-
-[Website] | [Installation] | [Documentation] | [Support] | [Contributing] | <a rel="me" href="https://fosstodon.org/@gohugoio">Mastodon</a>
-## Overview
-
-Hugo is a [static site generator] written in [Go], optimized for speed and designed for flexibility. With its advanced templating system and fast asset pipelines, Hugo renders a complete site in seconds, often less.
-
-Due to its flexible framework, multilingual support, and powerful taxonomy system, Hugo is widely used to create:
-
-- Corporate, government, nonprofit, education, news, event, and project sites
-- Documentation sites
-- Image portfolios
-- Landing pages
-- Business, professional, and personal blogs
-- Resumes and CVs
-
-Use Hugo's embedded web server during development to instantly see changes to content, structure, behavior, and presentation. Then deploy the site to your host, or push changes to your Git provider for automated builds and deployment.
-
-Hugo's fast asset pipelines include:
-
-- Image processing &ndash; Convert, resize, crop, rotate, adjust colors, apply filters, overlay text and images, and extract EXIF data
-- JavaScript bundling &ndash; Transpile TypeScript and JSX to JavaScript, bundle, tree shake, minify, create source maps, and perform SRI hashing.
-- Sass processing &ndash; Transpile Sass to CSS, bundle, tree shake, minify, create source maps, perform SRI hashing, and integrate with PostCSS
-- Tailwind CSS processing &ndash; Compile Tailwind CSS utility classes into standard CSS, bundle, tree shake, optimize, minify, perform SRI hashing, and integrate with PostCSS
-
-And with [Hugo Modules], you can share content, assets, data, translations, themes, templates, and configuration with other projects via public or private Git repositories.
-
-See the [features] section of the documentation for a comprehensive summary of Hugo's capabilities.
-
-## Sponsors
-
-<p>&nbsp;</p>
-<p float="left">
-  <a href="https://www.linode.com/?utm_campaign=hugosponsor&utm_medium=banner&utm_source=hugogithub" target="_blank"><img src="https://raw.githubusercontent.com/gohugoio/gohugoioTheme/master/assets/images/sponsors/linode-logo_standard_light_medium.png" width="200" alt="Linode"></a>
-&nbsp;&nbsp;&nbsp;
-  <a href="https://route4me.com/" target="_blank"><img src="https://raw.githubusercontent.com/gohugoio/gohugoioTheme/master/assets/images/sponsors/Route4MeLogoBlueOnWhite.svg" width="200" alt="Route Planning & Route Optimization Software"></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.jetbrains.com/go/?utm_source=OSS&utm_medium=referral&utm_campaign=hugo" target="_blank"><img src="https://raw.githubusercontent.com/gohugoio/gohugoioTheme/master/assets/images/sponsors/goland.svg" width="200" alt="The complete IDE crafted for professional Go developers."></a>
-</p>
-
-## Installation
-
-Install Hugo from a [prebuilt binary], package manager, or package repository. Please see the installation instructions for your operating system:
-
-- [macOS]
-- [Linux]
-- [Windows]
-- [DragonFly BSD, FreeBSD, NetBSD, and OpenBSD]
-
-## Build from source
-
-Hugo is available in two editions: standard and extended. With the extended edition you can:
-
-- Encode to the WebP format when processing images. You can decode WebP images with either edition.
-- Transpile Sass to CSS using the embedded LibSass transpiler. The extended edition is not required to use the Dart Sass transpiler.
-
-Prerequisites to build Hugo from source:
-
-- Standard edition: Go 1.20 or later
-- Extended edition: Go 1.20 or later, and GCC
-
-Build the standard edition:
-
-```text
-go install github.com/gohugoio/hugo@latest
+title: Wielerploeg Groot Amsterdam
+sidebar: True
+sidebarlogo: logo
+include_footer: True
+---
 ```
 
-Build the extended edition:
+Voor een nieuwsbericht:
 
-```text
-CGO_ENABLED=1 go install -tags extended github.com/gohugoio/hugo@latest
+```markdown
+---
+title: "Mooie overwinning in Assendelft"
+date: 2026-12-06
+layout: nieuws
+sidebar: false
+include_footer: True
+image: "/images/news/assendelft-2026/podium.jpg"
+---
 ```
-## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=gohugoio/hugo&type=Timeline)](https://star-history.com/#gohugoio/hugo&Timeline)
+De `date` bepaalt de volgorde op de nieuwspagina. De `image` is de grote foto bovenaan het bericht en in het overzicht.
 
-## Documentation
+### De tekst
 
-Hugo's [documentation] includes installation instructions, a quick start guide, conceptual explanations, reference information, and examples.
+| Je typt | Je ziet op de site |
+| --- | --- |
+| `## Trainingstijden` | Een kopje |
+| `### Zomer` | Een kleiner kopje |
+| `**belangrijk**` | **belangrijk** (vet) |
+| `*schuin*` | *schuin* (cursief) |
+| `- eerste punt` | Een opsommingsteken |
+| `1. eerste stap` | Een genummerde lijst |
+| `[naar wpga.nl](https://wpga.nl)` | Een link met de tekst "naar wpga.nl" |
+| Een lege regel | Een nieuwe alinea |
 
-Please submit documentation issues and pull requests to the [documentation repository].
+### Regels voor onze site
 
-## Support
+- **Gebruik nooit een kopje met één `#`.** De paginatitel komt al uit `title:` bovenaan. Begin kopjes in de tekst altijd met `##`.
+- **Foto's in een nieuwsbericht** plaats je zo, met een korte beschrijving voor slechtzienden:
 
-Please **do not use the issue queue** for questions or troubleshooting. Unless you are certain that your issue is a software defect, use the [forum].
-
-Hugo’s [forum] is an active community of users and developers who answer questions, share knowledge, and provide examples. A quick search of over 20,000 topics will often answer your question. Please be sure to read about [requesting help] before asking your first question.
-
-## Contributing
-
-You can contribute to the Hugo project by:
-
-- Answering questions on the [forum]
-- Improving the [documentation]
-- Monitoring the [issue queue]
-- Creating or improving [themes]
-- Squashing [bugs]
-
-Please submit documentation issues and pull requests to the [documentation repository].
-
-If you have an idea for an enhancement or new feature, create a new topic on the [forum] in the "Feature" category. This will help you to:
-
-- Determine if the capability already exists
-- Measure interest
-- Refine the concept
-
-If there is sufficient interest, [create a proposal]. Do not submit a pull request until the project lead accepts the proposal.
-
-For a complete guide to contributing to Hugo, see the [Contribution Guide](CONTRIBUTING.md).
-
-## Dependencies
-
-Hugo stands on the shoulders of great open source libraries. Run `hugo env --logLevel info` to display a list of dependencies.
-
-<details>
-<summary>See current dependencies</summary>
-
-```text
-cloud.google.com/go/compute/metadata="v0.2.3"
-cloud.google.com/go/iam="v1.1.5"
-cloud.google.com/go/storage="v1.35.1"
-cloud.google.com/go="v0.110.10"
-github.com/Azure/azure-sdk-for-go/sdk/azcore="v1.9.0"
-github.com/Azure/azure-sdk-for-go/sdk/azidentity="v1.4.0"
-github.com/Azure/azure-sdk-for-go/sdk/internal="v1.5.0"
-github.com/Azure/azure-sdk-for-go/sdk/storage/azblob="v1.2.0"
-github.com/Azure/go-autorest/autorest/to="v0.4.0"
-github.com/AzureAD/microsoft-authentication-library-for-go="v1.2.0"
-github.com/BurntSushi/locker="v0.0.0-20171006230638-a6e239ea1c69"
-github.com/alecthomas/chroma/v2="v2.14.0"
-github.com/armon/go-radix="v1.0.1-0.20221118154546-54df44f2176c"
-github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream="v1.5.4"
-github.com/aws/aws-sdk-go-v2/config="v1.26.1"
-github.com/aws/aws-sdk-go-v2/credentials="v1.16.12"
-github.com/aws/aws-sdk-go-v2/feature/ec2/imds="v1.14.10"
-github.com/aws/aws-sdk-go-v2/feature/s3/manager="v1.15.7"
-github.com/aws/aws-sdk-go-v2/internal/configsources="v1.3.5"
-github.com/aws/aws-sdk-go-v2/internal/endpoints/v2="v2.6.5"
-github.com/aws/aws-sdk-go-v2/internal/ini="v1.7.2"
-github.com/aws/aws-sdk-go-v2/internal/v4a="v1.2.9"
-github.com/aws/aws-sdk-go-v2/service/cloudfront="v1.35.4"
-github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding="v1.10.4"
-github.com/aws/aws-sdk-go-v2/service/internal/checksum="v1.2.9"
-github.com/aws/aws-sdk-go-v2/service/internal/presigned-url="v1.10.9"
-github.com/aws/aws-sdk-go-v2/service/internal/s3shared="v1.16.9"
-github.com/aws/aws-sdk-go-v2/service/s3="v1.47.5"
-github.com/aws/aws-sdk-go-v2/service/sso="v1.18.5"
-github.com/aws/aws-sdk-go-v2/service/ssooidc="v1.21.5"
-github.com/aws/aws-sdk-go-v2/service/sts="v1.26.5"
-github.com/aws/aws-sdk-go-v2="v1.26.1"
-github.com/aws/aws-sdk-go="v1.50.7"
-github.com/aws/smithy-go="v1.20.2"
-github.com/bep/clocks="v0.5.0"
-github.com/bep/debounce="v1.2.0"
-github.com/bep/gitmap="v1.1.2"
-github.com/bep/goat="v0.5.0"
-github.com/bep/godartsass/v2="v2.0.0"
-github.com/bep/godartsass="v1.2.0"
-github.com/bep/golibsass="v1.1.1"
-github.com/bep/gowebp="v0.3.0"
-github.com/bep/lazycache="v0.4.0"
-github.com/bep/logg="v0.4.0"
-github.com/bep/mclib="v1.20400.20402"
-github.com/bep/overlayfs="v0.9.2"
-github.com/bep/simplecobra="v0.4.0"
-github.com/bep/tmc="v0.5.1"
-github.com/clbanning/mxj/v2="v2.7.0"
-github.com/cli/safeexec="v1.0.1"
-github.com/cpuguy83/go-md2man/v2="v2.0.3"
-github.com/disintegration/gift="v1.2.1"
-github.com/dlclark/regexp2="v1.11.0"
-github.com/dustin/go-humanize="v1.0.1"
-github.com/evanw/esbuild="v0.21.4"
-github.com/fatih/color="v1.16.0"
-github.com/frankban/quicktest="v1.14.6"
-github.com/fsnotify/fsnotify="v1.7.0"
-github.com/getkin/kin-openapi="v0.123.0"
-github.com/ghodss/yaml="v1.0.0"
-github.com/go-openapi/jsonpointer="v0.20.2"
-github.com/go-openapi/swag="v0.22.8"
-github.com/gobuffalo/flect="v1.0.2"
-github.com/gobwas/glob="v0.2.3"
-github.com/gohugoio/go-i18n/v2="v2.1.3-0.20230805085216-e63c13218d0e"
-github.com/gohugoio/httpcache="v0.7.0"
-github.com/gohugoio/hugo-goldmark-extensions/extras="v0.2.0"
-github.com/gohugoio/hugo-goldmark-extensions/passthrough="v0.2.0"
-github.com/gohugoio/locales="v0.14.0"
-github.com/gohugoio/localescompressed="v1.0.1"
-github.com/golang-jwt/jwt/v5="v5.1.0"
-github.com/golang/groupcache="v0.0.0-20210331224755-41bb18bfe9da"
-github.com/golang/protobuf="v1.5.3"
-github.com/google/go-cmp="v0.6.0"
-github.com/google/s2a-go="v0.1.7"
-github.com/google/uuid="v1.4.0"
-github.com/google/wire="v0.5.0"
-github.com/googleapis/enterprise-certificate-proxy="v0.3.2"
-github.com/googleapis/gax-go/v2="v2.12.0"
-github.com/gorilla/websocket="v1.5.1"
-github.com/hairyhenderson/go-codeowners="v0.4.0"
-github.com/hashicorp/golang-lru/v2="v2.0.7"
-github.com/invopop/yaml="v0.2.0"
-github.com/jdkato/prose="v1.2.1"
-github.com/jmespath/go-jmespath="v0.4.0"
-github.com/josharian/intern="v1.0.0"
-github.com/kr/pretty="v0.3.1"
-github.com/kr/text="v0.2.0"
-github.com/kylelemons/godebug="v1.1.0"
-github.com/kyokomi/emoji/v2="v2.2.12"
-github.com/mailru/easyjson="v0.7.7"
-github.com/makeworld-the-better-one/dither/v2="v2.4.0"
-github.com/marekm4/color-extractor="v1.2.1"
-github.com/mattn/go-colorable="v0.1.13"
-github.com/mattn/go-isatty="v0.0.20"
-github.com/mattn/go-runewidth="v0.0.9"
-github.com/mitchellh/hashstructure="v1.1.0"
-github.com/mitchellh/mapstructure="v1.5.1-0.20231216201459-8508981c8b6c"
-github.com/mohae/deepcopy="v0.0.0-20170929034955-c48cc78d4826"
-github.com/muesli/smartcrop="v0.3.0"
-github.com/niklasfasching/go-org="v1.7.0"
-github.com/olekukonko/tablewriter="v0.0.5"
-github.com/pbnjay/memory="v0.0.0-20210728143218-7b4eea64cf58"
-github.com/pelletier/go-toml/v2="v2.2.2"
-github.com/perimeterx/marshmallow="v1.1.5"
-github.com/pkg/browser="v0.0.0-20210911075715-681adbf594b8"
-github.com/pkg/errors="v0.9.1"
-github.com/rogpeppe/go-internal="v1.12.0"
-github.com/russross/blackfriday/v2="v2.1.0"
-github.com/rwcarlsen/goexif="v0.0.0-20190401172101-9e8deecbddbd"
-github.com/sass/dart-sass/compiler="1.77.5"
-github.com/sass/dart-sass/implementation="1.77.5"
-github.com/sass/dart-sass/protocol="2.7.1"
-github.com/sass/libsass="3.6.5"
-github.com/spf13/afero="v1.11.0"
-github.com/spf13/cast="v1.6.0"
-github.com/spf13/cobra="v1.8.0"
-github.com/spf13/fsync="v0.10.1"
-github.com/spf13/pflag="v1.0.5"
-github.com/tdewolff/minify/v2="v2.20.20"
-github.com/tdewolff/parse/v2="v2.7.13"
-github.com/webmproject/libwebp="v1.3.2"
-github.com/yuin/goldmark-emoji="v1.0.3"
-github.com/yuin/goldmark="v1.7.4"
-go.opencensus.io="v0.24.0"
-go.uber.org/automaxprocs="v1.5.3"
-gocloud.dev="v0.36.0"
-golang.org/x/crypto="v0.23.0"
-golang.org/x/exp="v0.0.0-20221031165847-c99f073a8326"
-golang.org/x/image="v0.16.0"
-golang.org/x/mod="v0.17.0"
-golang.org/x/net="v0.25.0"
-golang.org/x/oauth2="v0.15.0"
-golang.org/x/sync="v0.7.0"
-golang.org/x/sys="v0.20.0"
-golang.org/x/text="v0.15.0"
-golang.org/x/time="v0.5.0"
-golang.org/x/tools="v0.20.0"
-golang.org/x/xerrors="v0.0.0-20231012003039-104605ab7028"
-google.golang.org/api="v0.152.0"
-google.golang.org/genproto/googleapis/api="v0.0.0-20231120223509-83a465c0220f"
-google.golang.org/genproto/googleapis/rpc="v0.0.0-20231120223509-83a465c0220f"
-google.golang.org/genproto="v0.0.0-20231120223509-83a465c0220f"
-google.golang.org/grpc="v1.59.0"
-google.golang.org/protobuf="v1.33.0"
-gopkg.in/yaml.v2="v2.4.0"
-gopkg.in/yaml.v3="v3.0.1"
-software.sslmate.com/src/go-pkcs12="v0.2.0"
+```markdown
+{{< newsimage src="/images/news/assendelft-2026/sprint.jpg" alt="Sprint op de Dorpsstraat" caption="De sprint om de overwinning" >}}
 ```
-</details>
+
+- **Links naar een andere pagina van onze eigen site** schrijf je zo. Als de pagina niet bestaat, weigert Hugo de site te bouwen, zodat er nooit een kapotte link online komt:
+
+```markdown
+[KOERS•KLAS]({{< ref "koersklas.md" >}})
+```
+
+- **Knoppen** onderaan een pagina kopieer je het makkelijkst van een bestaande pagina, bijvoorbeeld `content/jeugdverzet.md`.
+
+## Een pagina wijzigen via de GitHub-website
+
+Dit is de manier voor 90% van het werk: een tikfout verbeteren, een datum aanpassen of een alinea toevoegen. Alles gebeurt in je browser.
+
+### Bewerken
+
+1. Ga naar [github.com/BasBerk/zwc-dts](https://github.com/BasBerk/zwc-dts) en log in.
+2. Klik op de map `content` en zoek het bestand van de pagina. Weet je niet welk bestand het is? Kijk naar het webadres: zwc-dts.nl/trainingen staat in `content/trainingen.md`.
+3. Klik op het bestand en daarna rechtsboven op het potloodje ("Edit this file").
+4. Pas de tekst aan. Met het tabblad "Preview" zie je ongeveer hoe het eruit komt te zien.
+
+### Opslaan als voorstel
+
+5. Klik rechtsboven op de groene knop "Commit changes...".
+6. Schrijf bij "Commit message" in een paar woorden wat je hebt gedaan, bijvoorbeeld "Trainingstijden winter aangepast".
+7. Kies **"Create a new branch for this commit and start a pull request"**. Zo komt je wijziging niet direct online en kan het eerst gecontroleerd worden.
+8. Klik op "Propose changes".
+
+### Pull request openen
+
+9. Je ziet nu een pagina "Open a pull request". Schrijf eventueel een korte toelichting.
+10. Klik op "Create pull request".
+11. GitHub voert een korte beveiligingscheck uit (GitGuardian). Na een paar seconden zie je een groen vinkje. Let op: de site zelf wordt pas na de merge gebouwd, dus controleer je tekst goed met "Files changed".
+
+### Goedkeuren en live zetten
+
+12. Laat iemand anders meekijken als je twijfelt. Die kan reageren in het pull request.
+13. Is alles goed? Klik op "Merge pull request" en daarna op "Confirm merge".
+14. Klik eventueel op "Delete branch" om de kopie op te ruimen. Je wijziging is nu veilig opgeslagen in `master`.
+
+Na de merge staat je wijziging binnen een paar minuten op zwc-dts.nl.
+
+> **Mag het ook direct?** Bij stap 7 kun je ook "Commit directly to the master branch" kiezen. Dan gaat de wijziging meteen live, zonder controle. Doe dat alleen bij een kleine tikfout waar je zeker van bent.
+
+## Een nieuwsbericht of nieuwe pagina toevoegen
+
+Eerst upload je de foto's, daarna maak je het tekstbestand aan. In die volgorde, want de tekst verwijst naar de foto's.
+
+### Foto's uploaden
+
+1. Ga in de repository naar `static/images/news/`.
+2. Klik op "Add file" en dan "Upload files".
+3. Wil je een nieuwe map, bijvoorbeeld `assendelft-2026`? Sleep dan je foto's erin en zet bovenaan in het padveld de mapnaam erbij: `static/images/news/assendelft-2026/`. Je kunt ook eerst de map openen als die al bestaat.
+4. Gebruik bestandsnamen zonder spaties, bijvoorbeeld `podium.jpg`.
+5. Maak foto's vooraf kleiner, liefst onder 1 MB per foto. Telefoonfoto's van 5 MB maken de site traag.
+6. Kies "Create a new branch" en klik op "Propose changes". Onthoud de naam van de branch.
+
+### Het bericht schrijven
+
+1. Ga naar `content/nieuws/`. Kies linksboven de branch van je foto's, zodat alles in één pull request komt.
+2. Klik op "Add file" en dan "Create new file".
+3. Geef het bestand een naam als `ronde-van-assendelft-2026.md`.
+4. Kopieer de frontmatter van een nieuwsbericht uit het hoofdstuk Markdown, en vul titel, datum en foto in.
+5. Schrijf je tekst eronder.
+6. Klik op "Commit changes...", kies dezelfde branch en maak daarna het pull request aan zoals hierboven beschreven.
+
+Tip: open een bestaand bericht, bijvoorbeeld `content/nieuws/koersklas.md`, en gebruik het als voorbeeld.
+
+### Een nieuwe pagina in het menu zetten
+
+Een losse pagina, zoals `content/wpga.md`, verschijnt niet vanzelf in het menu. Daarvoor pas je `hugo.yaml` aan.
+
+1. Open `hugo.yaml` en klik op het potloodje.
+2. Zoek een bestaande menu-regel, bijvoorbeeld:
+
+```yaml
+    - title: KOERS•KLAS
+      url: /koersklas
+```
+
+3. Kopieer die twee regels en zet ze eronder, met jouw titel en webadres.
+4. **Let op de spaties aan het begin van elke regel.** In dit bestand betekenen ze iets. Neem exact hetzelfde aantal spaties over als de regel erboven, en gebruik nooit de Tab-toets.
+5. Wil je de pagina ook onderaan in de footer? Zoek dan in hetzelfde bestand naar `column1` en voeg daar op dezelfde manier een `- text:` en `link:` toe.
+
+Twijfel je bij `hugo.yaml`? Gebruik dan zeker een pull request en vraag iemand mee te kijken. Een fout in dit bestand kan de hele site tegenhouden.
+
+## Na het mergen: online en controleren
+
+Na een merge bouwt GitHub de site automatisch opnieuw. Dat duurt ongeveer 1 minuut, daarna staat de wijziging op zwc-dts.nl.
+
+### Volgen of het gelukt is
+
+1. Klik in de repository bovenaan op het tabblad **Actions**.
+2. Bovenaan staat "Deploy Hugo site to Pages" met de naam van je pull request.
+3. Een geel bolletje betekent bezig, een groen vinkje gelukt, een rood kruisje mislukt.
+4. Bij een groen vinkje: open zwc-dts.nl en ververs de pagina met Ctrl+F5 (Windows) of Cmd+Shift+R (Mac). Zonder verversen toont je browser soms nog de oude versie.
+
+### Als het misgaat
+
+| Wat zie je | Wat is er waarschijnlijk aan de hand | Wat doe je |
+| --- | --- | --- |
+| Rood kruisje bij Actions | Hugo kan de site niet bouwen. Vaak een link met `ref` naar een pagina die niet bestaat, of een spatie te veel in `hugo.yaml`. | Klik op het kruisje en lees de rode regel. Herstel het bestand of vraag hulp. De oude site blijft gewoon online staan. |
+| Wijziging niet zichtbaar | De browser toont een oude versie, of de bouw is nog bezig. | Wacht 2 minuten en ververs met Ctrl+F5 of Cmd+Shift+R. |
+| Foto niet zichtbaar | Het pad klopt niet precies, of er zit een hoofdletter verschil in de naam. | Vergelijk het pad in de tekst letter voor letter met de bestandsnaam. `Foto.JPG` is niet hetzelfde als `foto.jpg`. |
+| Pagina ziet er rommelig uit | Een HTML-stukje (bijvoorbeeld van de knoppen) is niet goed afgesloten. | Vergelijk met een pagina die wel goed is en kopieer het blok opnieuw. |
+
+### Een fout terugdraaien
+
+Niets gaat verloren. Elke oude versie blijft bewaard.
+
+1. Ga naar het tabblad **Pull requests** en kies "Closed".
+2. Open het pull request dat de fout veroorzaakte.
+3. Klik onderaan op **"Revert"**. GitHub maakt een nieuw pull request dat de wijziging ongedaan maakt.
+4. Merge dat pull request. Na ongeveer 1 minuut staat de oude versie weer online.
+
+## Voor gevorderden: werken op je eigen computer
+
+Voor grotere klussen, zoals een nieuwe wedstrijdpagina of het aanpassen van de vormgeving, is werken op je eigen computer prettiger. Dan zie je het resultaat direct, nog voordat iets online staat. Voor gewone tekstwijzigingen is dit niet nodig.
+
+### Eenmalig installeren
+
+| Programma | Waarvoor | Downloaden |
+| --- | --- | --- |
+| GitHub Desktop | De repository naar je computer halen en wijzigingen terugsturen, met knoppen in plaats van commando's | [desktop.github.com](https://desktop.github.com) |
+| Visual Studio Code | Een teksteditor die Markdown en `hugo.yaml` overzichtelijk toont | [code.visualstudio.com](https://code.visualstudio.com) |
+| Hugo (extended) | De site op je eigen computer bouwen en bekijken. Gebruik versie 0.152.2, dezelfde als GitHub. | Mac: `brew install hugo`. Windows: `winget install Hugo.Hugo.Extended` |
+
+### Zo werk je
+
+1. Open GitHub Desktop, log in en kies "Clone a repository". Kies BasBerk/zwc-dts.
+2. Klik op "Current Branch" en dan "New Branch". Geef hem een naam als `uitslagen-december`.
+3. Klik op "Open in Visual Studio Code".
+4. Open in VS Code het menu Terminal en dan "New Terminal". Typ `hugo server` en druk op Enter.
+5. Open in je browser `http://localhost:1313`. Dit is je eigen kopie van de site. Elke keer dat je een bestand opslaat, ververst de pagina vanzelf.
+6. Klaar? Ga terug naar GitHub Desktop. Je ziet links je gewijzigde bestanden. Vul linksonder een korte omschrijving in en klik op "Commit to …".
+7. Klik op "Publish branch" en daarna op "Create Pull Request". Je komt op github.com uit en gaat verder zoals beschreven bij "Pull request openen".
+
+Ziet de lokale site er vreemd uit na veel wijzigingen? Stop Hugo met Ctrl+C, start `hugo server` opnieuw en ververs de browser met Ctrl+F5 of Cmd+Shift+R.
+
+### Makkelijker: de dev container in VS Code
+
+In de repository zit een kant-en-klare werkomgeving, een zogeheten dev container. Daarmee hoef je Hugo niet zelf te installeren: VS Code zet alles klaar en start de site vanzelf, zodat je je wijzigingen ziet voordat ze online gaan.
+
+Eenmalig nodig:
+
+- [Visual Studio Code](https://code.visualstudio.com)
+- [Docker Desktop](https://www.docker.com/products/docker-desktop/) (gratis voor persoonlijk gebruik en verenigingen). Start het na de installatie één keer op.
+- In VS Code de extensie **Dev Containers** van Microsoft (via het blokjes-icoon links, zoek op "Dev Containers").
+
+Zo werk je:
+
+1. Haal de repository binnen met GitHub Desktop (stap 1 en 2 hierboven) en open de map in VS Code.
+2. VS Code toont rechtsonder de melding "Reopen in Container". Klik erop. Zie je de melding niet? Druk op F1 en kies "Dev Containers: Reopen in Container".
+3. De eerste keer duurt het een paar minuten, omdat de werkomgeving wordt gebouwd. Daarna start het binnen een halve minuut.
+4. Hugo start automatisch. Open in je browser `http://localhost:1313`. Elke keer dat je een bestand opslaat, ververst de pagina vanzelf.
+5. Klaar? Commit en publiceer je branch met GitHub Desktop of met het bronbeheer-icoon links in VS Code, en maak het pull request aan zoals hierboven.
+
+Docker Desktop moet aan staan zolang je in de container werkt. Gebruik je Windows? Open de map dan vanuit WSL of gebruik GitHub Codespaces. Met Codespaces draait dezelfde container in je browser, zonder dat je iets installeert.
+
+## Spiekbriefje
+
+| Ik wil… | Waar | Hoe |
+| --- | --- | --- |
+| Een tikfout verbeteren | Het `.md`-bestand in `content/` | Potloodje, aanpassen, pull request, merge |
+| Een nieuwsbericht plaatsen | `content/nieuws/` + foto's in `static/images/news/<onderwerp>/` | Foto's uploaden, nieuw bestand, pull request, merge |
+| Een pagina in het menu zetten | `hugo.yaml` | Bestaande menu-regel kopiëren, spaties precies overnemen |
+| Een sponsorlogo toevoegen | `static/images/logos/clients/` + `hugo.yaml` | Logo uploaden en vragen aan de beheerder om het in `hugo.yaml` te zetten |
+| Zien of mijn wijziging online is | Tabblad Actions | Groen vinkje? Ververs zwc-dts.nl met Ctrl+F5 |
+| Een fout ongedaan maken | Tabblad Pull requests, Closed | Revert, merge |
+
+### Drie gouden regels
+
+1. Gebruik bij twijfel altijd een pull request. Dan kijkt er nog iemand mee voordat het online gaat.
+2. Kopieer van een pagina die al goed werkt. Dat voorkomt de meeste fouten.
+3. Je kunt niets kapotmaken wat niet terug te draaien is. Elke versie blijft bewaard.
+
+### Hulp vragen
+
+Vastgelopen? Stuur de beheerder van de website een bericht met de link naar je pull request of naar het rode kruisje bij Actions. Daarmee is meestal in één oogopslag te zien wat er mis is.
