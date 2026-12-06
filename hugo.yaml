@@ -97,6 +97,8 @@ params:
       url: /categorie/elite_belofte
     - title: KOERS•KLAS
       url: /koersklas
+    - title: WPGA
+      url: /wpga
     - title: Trainingen
       url: /trainingen
 
@@ -233,6 +235,8 @@ params:
           link: /categorie/overzicht
         - text: KOERS•KLAS
           link: /koersklas
+        - text: WPGA
+          link: /wpga
       column2:
         title: "Wedstrijden"
         links:

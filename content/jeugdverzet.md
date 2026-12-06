@@ -36,4 +36,13 @@ Twijfel je over de juiste tandwielcombinatie? Stel je vraag gerust tijdens de tr
   <a href="/categorie/jeugd" class="button is-danger">
     <span>Terug naar jeugd</span>
   </a>
+  <a href="/proefles-jeugd" class="button is-info">
+    <span>Proefles</span>
+  </a>
+  <a href="/jeugd-aan-de-slag" class="button is-info">
+    <span>Wat heb je nodig?</span>
+  </a>
+  <a href="/knwu-licenties" class="button is-info">
+    <span>KNWU licenties</span>
+  </a>
 </div>

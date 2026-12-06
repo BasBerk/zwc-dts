@@ -41,4 +41,13 @@ Het veld- en baanseizoen loopt over twee kalenderjaren (oktober t/m maart). Daar
   <a href="/categorie/jeugd" class="button is-danger">
     <span>Terug naar jeugd</span>
   </a>
+  <a href="/proefles-jeugd" class="button is-info">
+    <span>Proefles</span>
+  </a>
+  <a href="/jeugd-aan-de-slag" class="button is-info">
+    <span>Wat heb je nodig?</span>
+  </a>
+  <a href="/jeugdverzet" class="button is-info">
+    <span>Jeugdverzet</span>
+  </a>
 </div>
