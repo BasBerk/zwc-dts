@@ -130,6 +130,8 @@ params:
       url: /over-dts/over-dts
     - title: Contributie
       url: /over-dts/contributie
+    - title: Vrijwilligers
+      url: /over-dts/vrijwilligers
     - title: Contact
       url: /contact
   - title: lid worden
