@@ -35,4 +35,13 @@ Wil je starten met het rijden van wedstrijden? Dan heb je naast je clublidmaatsc
   <a href="/categorie/jeugd" class="button is-danger">
     <span>Terug naar jeugd</span>
   </a>
+  <a href="/proefles-jeugd" class="button is-info">
+    <span>Proefles</span>
+  </a>
+  <a href="/knwu-licenties" class="button is-info">
+    <span>KNWU licenties</span>
+  </a>
+  <a href="/jeugdverzet" class="button is-info">
+    <span>Jeugdverzet</span>
+  </a>
 </div>

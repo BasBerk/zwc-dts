@@ -19,4 +19,13 @@ Wil je een proefles volgen? Laat je gegevens achter en we nemen zo snel mogelijk
   <a href="/contact" class="button is-danger">
     <span>Terug naar contact</span>
   </a>
+  <a href="/jeugd-aan-de-slag" class="button is-info">
+    <span>Wat heb je nodig?</span>
+  </a>
+  <a href="/knwu-licenties" class="button is-info">
+    <span>KNWU licenties</span>
+  </a>
+  <a href="/jeugdverzet" class="button is-info">
+    <span>Jeugdverzet</span>
+  </a>
 </div>
